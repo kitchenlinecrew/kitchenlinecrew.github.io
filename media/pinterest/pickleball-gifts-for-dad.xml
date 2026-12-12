@@ -1,20 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>Kitchen Line Crew: Pickleball Gifts for Dad</title>
     <link>https://kitchenlinecrew.com</link>
     <description>New pins for the Pickleball Gifts for Dad board by Kitchen Line Crew.</description>
     <language>en-us</language>
     <atom:link href="https://kitchenlinecrew.com/media/pinterest/pickleball-gifts-for-dad.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 13 Nov 2026 02:00:00 GMT</lastBuildDate>
-    <item>
-      <title>King of the Non-Volley Zone Pickleball Mug, Gift for Pickleball Dads</title>
-      <link>https://kitchenlinecrew.com/gifts/under-35?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=pickleball-gifts-for-dad&amp;utm_content=product-king-of-nvz-mug</link>
-      <description>“King of the Non-Volley Zone” on a pickleball mug. An easy birthday or Christmas gift for pickleball grandpas and anyone who lives at the kitchen line. Printed and shipped in the US. From the Kitchen Line Crew shop on Etsy.</description>
-      <guid isPermaLink="false">product-king-of-nvz-mug@pickleball-gifts-for-dad</guid>
-      <pubDate>Fri, 13 Nov 2026 02:00:00 GMT</pubDate>
-      <enclosure url="https://kitchenlinecrew.com/media/pinterest/pins/product-king-of-nvz-mug.png" length="111087" type="image/png" />
-      <media:content url="https://kitchenlinecrew.com/media/pinterest/pins/product-king-of-nvz-mug.png" medium="image" type="image/png" />
-    </item>
   </channel>
 </rss>
