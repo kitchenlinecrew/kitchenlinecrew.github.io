@@ -1,10 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>Kitchen Line Crew: Pickleball Gifts for Women</title>
     <link>https://kitchenlinecrew.com</link>
     <description>New pins for the Pickleball Gifts for Women board by Kitchen Line Crew.</description>
     <language>en-us</language>
     <atom:link href="https://kitchenlinecrew.com/media/pinterest/pickleball-gifts-for-women.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 31 Dec 2026 01:15:00 GMT</lastBuildDate>
+    <item>
+      <title>Dink Queen Pickleball Mug, Valentine's Day Gift for Her</title>
+      <link>https://kitchenlinecrew.com/which-player/dink-queen?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=pickleball-gifts-for-women&amp;utm_content=series-valentine-women-callit-dink-queen-mug</link>
+      <description>“Dink Queen” on a pickleball mug. A Valentine's Day gift for the woman you share a court with. Printed and shipped in the US. From the Kitchen Line Crew shop on Etsy.</description>
+      <guid isPermaLink="false">series-valentine-women-callit-dink-queen-mug@pickleball-gifts-for-women</guid>
+      <pubDate>Thu, 31 Dec 2026 01:15:00 GMT</pubDate>
+      <enclosure url="https://kitchenlinecrew.com/media/pinterest/pins/series-valentine-women-callit-dink-queen-mug.png" length="136920" type="image/png" />
+      <media:content url="https://kitchenlinecrew.com/media/pinterest/pins/series-valentine-women-callit-dink-queen-mug.png" medium="image" type="image/png" />
+    </item>
   </channel>
 </rss>
