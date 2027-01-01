@@ -1,10 +1,29 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>Kitchen Line Crew: Pickleball Gifts for Men</title>
     <link>https://kitchenlinecrew.com</link>
     <description>New pins for the Pickleball Gifts for Men board by Kitchen Line Crew.</description>
     <language>en-us</language>
     <atom:link href="https://kitchenlinecrew.com/media/pinterest/pickleball-gifts-for-men.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 01 Jan 2027 03:30:00 GMT</lastBuildDate>
+    <item>
+      <title>Drive First, Ask Later Pickleball Mug, Coffee Gift for Him</title>
+      <link>https://kitchenlinecrew.com/which-player/banger?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=pickleball-gifts-for-men&amp;utm_content=series-coffee-men-callit-banger-mug</link>
+      <description>“Drive First, Ask Later” on a pickleball mug. For the first cup before the first serve. Printed and shipped in the US. From the Kitchen Line Crew shop on Etsy.</description>
+      <guid isPermaLink="false">series-coffee-men-callit-banger-mug@pickleball-gifts-for-men</guid>
+      <pubDate>Fri, 01 Jan 2027 03:30:00 GMT</pubDate>
+      <enclosure url="https://kitchenlinecrew.com/media/pinterest/pins/series-coffee-men-callit-banger-mug.png" length="139598" type="image/png" />
+      <media:content url="https://kitchenlinecrew.com/media/pinterest/pins/series-coffee-men-callit-banger-mug.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>Erne Hunter Pickleball Mug, Valentine's Day Gift for Him</title>
+      <link>https://kitchenlinecrew.com/which-player/erne-hunter?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=pickleball-gifts-for-men&amp;utm_content=series-valentine-men-callit-erne-hunter-mug</link>
+      <description>“Erne Hunter” on a pickleball mug. A Valentine's Day gift for the man you share a court with. Printed and shipped in the US. From the Kitchen Line Crew shop on Etsy.</description>
+      <guid isPermaLink="false">series-valentine-men-callit-erne-hunter-mug@pickleball-gifts-for-men</guid>
+      <pubDate>Fri, 01 Jan 2027 01:15:00 GMT</pubDate>
+      <enclosure url="https://kitchenlinecrew.com/media/pinterest/pins/series-valentine-men-callit-erne-hunter-mug.png" length="123449" type="image/png" />
+      <media:content url="https://kitchenlinecrew.com/media/pinterest/pins/series-valentine-men-callit-erne-hunter-mug.png" medium="image" type="image/png" />
+    </item>
   </channel>
 </rss>

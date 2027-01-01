@@ -1,10 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>Kitchen Line Crew: Pickleball Gift Guides</title>
     <link>https://kitchenlinecrew.com</link>
     <description>New pins for the Pickleball Gift Guides board by Kitchen Line Crew.</description>
     <language>en-us</language>
     <atom:link href="https://kitchenlinecrew.com/media/pinterest/pickleball-gift-guides.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 01 Jan 2027 00:30:00 GMT</lastBuildDate>
+    <item>
+      <title>Valentine Gifts for a Pickleball Mom</title>
+      <link>https://kitchenlinecrew.com/gifts/mom?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=pickleball-gift-guides&amp;utm_content=series-guide-valentine-mom</link>
+      <description>Valentine Gifts for a Pickleball Mom: shirts and mugs from the Kitchen Line Crew shop, on one page. Printed and shipped in the US.</description>
+      <guid isPermaLink="false">series-guide-valentine-mom@pickleball-gift-guides</guid>
+      <pubDate>Fri, 01 Jan 2027 00:30:00 GMT</pubDate>
+      <enclosure url="https://kitchenlinecrew.com/media/pinterest/pins/series-guide-valentine-mom.png" length="144108" type="image/png" />
+      <media:content url="https://kitchenlinecrew.com/media/pinterest/pins/series-guide-valentine-mom.png" medium="image" type="image/png" />
+    </item>
   </channel>
 </rss>
